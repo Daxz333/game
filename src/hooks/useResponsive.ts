@@ -7,7 +7,7 @@ export function useResponsive() {
             const vw = Math.max(docEl.clientWidth, window.innerWidth || 0);
 
             const base = 16;
-            // vw 比例缩放 font-size（使 rem 适配）
+            // vw 缩放
             const newSize = Math.max(12, Math.min(20, base * (vw / 375)));
             docEl.style.fontSize = `${newSize}px`;
         }

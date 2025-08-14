@@ -1,8 +1,7 @@
 import { useEffect, useRef, useCallback } from 'react';
 
-/**
-循环
- */
+//游戏循环
+
 export function useGameLoop() {
     const runningRef = useRef(true);
     const frameRef = useRef<number | null>(null);

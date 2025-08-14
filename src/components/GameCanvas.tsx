@@ -109,7 +109,7 @@ export default function GameCanvas() {
                 }
             }
 
-            // 绘制背景层
+            // 背景层
             const bg = bgCanvasRef.current;
             if (bg) {
                 const ctx = bg.getContext("2d");
@@ -122,7 +122,7 @@ export default function GameCanvas() {
                 }
             }
 
-            // 绘制前景层
+            // 游戏界面
             const fg = fgCanvasRef.current;
             if (fg) {
                 const ctx = fg.getContext("2d");
@@ -169,7 +169,7 @@ export default function GameCanvas() {
         return () => cancelAnimationFrame(animationFrameId);
     }, [paused, size.width, size.height, spawnObstacle, score]);
 
-    // 点击或触摸跳跃
+    // 移动端适配
     useEffect(() => {
         const fg = fgCanvasRef.current;
         if (!fg) return;
